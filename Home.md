@@ -1,0 +1,7 @@
+Welcome to the CFA_Campaign_Webapp wiki!
+
+The CFA Campaign Wiki is a joint collaboration effort between Country Fire Authority volunteers and the University of South Australia to put together a public-facing web application where local communities can see live locations of CFA Appliance locations during campaigns.
+
+The initial campaign and use case is for The Basin Santa Run 2021 - where local residents of The Basin can see a live location tracking of Santa on Christmas Eve as Santa teams up with The Basin's CFA team to do a safety review of landing on people's roofs to ensure that fire safety precautions are met (clear gutters, working smoke alarms) due to the light emission and radiant heat from Rudolph's nose.
+
+Subsequent use cases will be for local brigades within the CFA (and, hopefully, other Australian volunteer services) to broadcast their live locations during a campaign event. These could be training days to emit to the local area residents where Fire Trucks or Services will be moving to throughout the day for kids to see them in action, or, should policy allow it, actual fire fighting campaigns and strike team movements should Operations determine it is in the public interest to know where appliances are located and planned routes for the day.
